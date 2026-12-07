@@ -7,6 +7,7 @@ Proyecto del **Producto 2 · Unidad II** de *Aplicaciones Web Progresivas* · Pr
 | | Enlace |
 |---|---|
 | 🌐 **Aplicación publicada** | https://jazyelae.github.io/alertavecinal/ |
+| 🚀 **Landing page** (presentación de la app) | https://jazyelae.github.io/alertavecinal-landing/ · repositorio: https://github.com/JazyelAe/alertavecinal-landing |
 | 🧪 **Modo demostración** (datos de ejemplo, sin cuenta) | https://jazyelae.github.io/alertavecinal/?demo=1 |
 | ⚙️ **Backend (Google Apps Script)** | https://script.google.com/macros/s/AKfycbyA-8YNUHxTZ0XILx0vCNW0PV-lX_SlT-zDDEMG_7wUcgRelPpH_9_MfC0GzfSZihiJkg/exec |
 | 📰 Vista de servidor: Boletín público | [`…/exec?vista=boletin`](https://script.google.com/macros/s/AKfycbyA-8YNUHxTZ0XILx0vCNW0PV-lX_SlT-zDDEMG_7wUcgRelPpH_9_MfC0GzfSZihiJkg/exec?vista=boletin) |
